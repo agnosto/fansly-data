@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-08T17:15:10.965Z",
-  "jsFile": "2026-12-06T22-06-21-371Z_52ca2747_main.7234f6f768e166ad.js",
-  "hash": "52ca274718a62453bca806a3a78cea777a134e0babcce6b8d83fcf127b2cfea4",
+  "timestamp": "2026-12-09T02:56:40.915Z",
+  "jsFile": "2026-12-09T02-56-08-646Z_735cdffe_main.33a91f49f8b00057.js",
+  "hash": "735cdffe74c5b45446ffecc78cb15423574a672f56ad772d20fc96474266a186",
   "versionPlatform": "web",
   "version": "0.48.11",
   "latestVersion": "0.48.11",
-  "versionTimestamp": 1796750104352,
+  "versionTimestamp": 1796784963089,
   "checkKeys": [
     {
       "pattern": "Array Reverse",
@@ -13,7 +13,7 @@
     },
     {
       "pattern": "Other",
-      "value": "O.join(\"-\")}isValid(_e){return!0}getDeviceId(){return this.deviceService?this.deviceService.getDeviceIdSync():\"\"}getSessionId(){if(!this.sessionService)return\"\""
+      "value": "O.join(\"-\")}isValid(pe){return!0}getDeviceId(){return this.deviceService?this.deviceService.getDeviceIdSync():\"\"}getSessionId(){if(!this.sessionService)return\"\""
     }
   ],
   "headers": [
