@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-29T21:38:57.513Z",
+  "filename": "main.9ced90b3bc01c070.js",
+  "hash": "85fc7ddd54d26959626e7864a4b3dbb5118a1049a1d1c4b967855a5184b9c4a6",
+  "version": "0.48.11",
+  "latestVersion": "0.48.11",
+  "versionTimestamp": 1798580293264,
+  "checkKeys": [
+    {
+      "pattern": "Array Reverse",
+      "value": "oybZy8-fySzis-bubayf"
+    },
+    {
+      "pattern": "Other",
+      "value": "D.join(\"-\")}isValid(S){return!0}getDeviceId(){return this.deviceService?this.deviceService.getDeviceIdSync():\"\"}getSessionId(){if(!this.sessionService)return\"\""
+    }
+  ],
+  "headers": [
+    {
+      "name": "fansly-client-check",
+      "description": "Client check hash value"
+    },
+    {
+      "name": "fansly-client-id",
+      "description": "Client device ID"
+    },
+    {
+      "name": "fansly-client-ts",
+      "description": "Client timestamp"
+    },
+    {
+      "name": "fansly-session-id",
+      "description": "Session ID"
+    }
+  ],
+  "apiRequests": []
+}
